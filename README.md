@@ -28,12 +28,6 @@ Numbers are walking success rates across 20 episodes. Other training runs are in
 
 At high friction, the friction conditioned Ant travelled **15.7 m further on average** than the unconditioned random friction Ant in a paired comparison. It covered more distance on **15 of 20** matching seeds.
 
-![Test with incorrect friction information](figures/incorrect_friction_test.png)
-
-With actual ground friction fixed at `2.0`, walking success dropped from **40%** when the policy was told `2.0`, to **10%** when told `0.3`, and **5%** when told `1.0`. That suggests the network learnt to use the extra friction input.
-
-One thing that surprised me was that the original PPO policy still had slightly better walking success than the friction conditioned version. Randomising friction did not automatically make the robot more robust.
-
 ## Code
 
 The main files are:
