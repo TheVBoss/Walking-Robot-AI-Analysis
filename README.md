@@ -46,5 +46,3 @@ Install dependencies with `python -m pip install -r requirements.txt`. Run train
 ## What I learnt
 
 This was mainly about understanding PPO, Gymnasium environments, changing MuJoCo physics correctly, comparing trained policies fairly, and checking whether an extra observation actually influences a network.
-
-It's a learning milestone, not a finished research paper. The comparisons use a small number of training runs and cannot show that one training approach is generally better.
