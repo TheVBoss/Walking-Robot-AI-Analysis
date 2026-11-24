@@ -9,7 +9,7 @@ I experimented with Domain Randomisation and Friction Conditioned PPO to investi
 
 ## What I tried
 
-* **Original PPO:** trained the Ant on the default ground.
+* **Original PPO:** trained the Ant on the default ground. (Friction coefficient is `1.0`)
 * **Random friction:** changed ground friction between `0.3` and `2.0` each episode.
 * **Friction as an input:** trained with random friction again, but told the policy the current coefficient.
 * **Wrong friction test:** kept the real ground at `2.0` and deliberately gave the policy the wrong value.
