@@ -1,0 +1,7 @@
+gymnasium[mujoco]
+stable-baselines3
+numpy
+pandas
+scipy
+matplotlib
+tensorboard

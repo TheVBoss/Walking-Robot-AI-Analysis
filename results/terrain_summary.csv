@@ -1,0 +1,16 @@
+policy,friction,walking_success_pct
+Fixed friction baseline,0.3,100
+Fixed friction baseline,1.0,75
+Fixed friction baseline,2.0,45
+Random friction first run,0.3,90
+Random friction first run,1.0,60
+Random friction first run,2.0,10
+Random friction seed 42,0.3,50
+Random friction seed 42,1.0,25
+Random friction seed 42,2.0,5
+Random friction forward reward x2,0.3,80
+Random friction forward reward x2,1.0,10
+Random friction forward reward x2,2.0,0
+Friction conditioned seed 42,0.3,85
+Friction conditioned seed 42,1.0,70
+Friction conditioned seed 42,2.0,40
