@@ -1,6 +1,6 @@
 # Walking Robot AI, PPO and Friction
 
-Learning reinforcement learning with Python, Gymnasium's MuJoCo `Ant-v5`, and Stable Baselines3 PPO, which is built on PyTorch.
+I tried learning reinforcement learning with Python, Gymnasium's MuJoCo `Ant-v5`, and Stable Baselines3 PPO, which is built on PyTorch.
 
 I trained a simulated quadruped to walk, then played around with how changing ground friction affects its behaviour. 
 I experimented with Domain Randomisation and Friction Conditioned PPO to investigate how different training approaches affect the robot's ability to walk across varying ground friction conditions, and to determine which approach performed better.
